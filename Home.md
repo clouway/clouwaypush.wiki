@@ -1,5 +1,5 @@
 Welcome to the clouwaypush wiki!
 
 ### Documentation
-[Subscribe for event](Subscribing for event)
+* [Subscribe for event](Subscribing for event)
 
