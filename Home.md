@@ -17,7 +17,53 @@ Server-side setting.
     install(new PushChannelModule(subscriptionsRenewTimeInMinutes, GsonPushEventSerializer.class));
 ```  
 
+3)
+  Now lets create our example classes   
+  Our Data Transfer Object - DTO   
+```java
+class LanguageDto {
 
+  public String id;
+  public Boolean isActive;
+
+  @SuppressWarnings("unused")
+  public LanguageDto() {
+  }
+
+  public LanguageDto(String id, Boolean isActive) {
+    this.id = id;
+    this.isActive = isActive;
+  }
+}
+```
+
+The PUSH EVENT:
+```java
+public class LanguageAddedPushEvent extends PushEvent{
+  private final LanguageDto language;
+
+  protected LanguageAddedPushEvent(String key, LanguageDto language) {
+    super(key);
+    this.language = language;
+  }
+}
+```  
+
+And finally lets say the rest service there we are going to create the Push Event
+```java
+  @Post
+  public Reply<?> add(Request request) {
+
+    String languageName = request.param("languageName");
+
+    Language language = new Language(languageName, false);
+
+    repository.add(language);
+    pushService.get().pushEvent(new LanguageAddedPushEvent("RegisteredLanguage", new LanguageDto(languageName, false)));
+
+    return Reply.saying().ok();
+  }
+```  
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
