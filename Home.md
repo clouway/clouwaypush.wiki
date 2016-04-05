@@ -82,7 +82,7 @@ or like a script in index.html:
 ```javascript 
 <script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>
 ```
-  
+  be careful with absolute and relative paths :smile: 
   
 3) As we mentioned index.html has to do one more thing here. Add one more line:
 ```javascript
@@ -91,7 +91,8 @@ or like a script in index.html:
 If intrested why it is needed here is some more information:
 https://cloud.google.com/appengine/docs/java/channel/javascript
 
-4)
+4)  
+
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
