@@ -95,11 +95,23 @@ https://cloud.google.com/appengine/docs/java/channel/javascript
 
 4)  Last step - attach the handler in the controller:
 
-There are three parts.
+There are five simple parts.
+
+- add the module
+```javascript
+angular.module('ourApp.languages', [
+    'clouway-push',
+  ])
+```
+
+- inject `pushApi` the service in the controller
+```javascript
+.controller('LanguagesCtrl', function LanguagesCtrl($scope, pushApi) {
+```
 
 - create the handler  
 ```javascript  
-    var registeredLanguageBind = pushApi.bulkBind('RegisteredLanguage', function (data) {
+    var registeredLanguageHandler = pushApi.bulkBind('RegisteredLanguage', function (data) {
 
       var language = data.language;
 
@@ -117,7 +129,7 @@ pushApi.flushBulkBind();
 ```javascript
     // Cleaning up the push event bindings when the page is changed($scope is destroyed).
     $scope.$on('$destroy', function (event) {
-      pushApi.unbind('RegisteredLanguage', registeredLanguageBind);
+      pushApi.unbind('RegisteredLanguage', registeredLanguageHandler);
     });
 ```
     
