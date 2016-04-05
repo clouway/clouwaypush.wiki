@@ -76,7 +76,7 @@ Now time to go to the frontend part...
   
   
 2)  Add it to build-config.js in js vendor-files section: 
-`'vendor/clouwaypush/frontend/dist/clouwaypush.js',`
+`'vendor/clouwaypush/frontend/dist/clouwaypush.js',`  
 or like a script in index.html:
 `<script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>`
   
