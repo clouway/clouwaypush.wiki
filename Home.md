@@ -49,7 +49,7 @@ public class LanguageAddedPushEvent extends PushEvent{
 }
 ```  
 
-And finally lets say the REST SERVICE there we are going to create the Push Event
+And finally lets say the REST SERVICE where we are going to create the Push Event
 ```java
   @Post
   public Reply<?> add(Request request) {
