@@ -68,7 +68,7 @@ And finally lets say the REST SERVICE where we are going to create the Push Even
 Bang! Everything is done. Easy isn't it?
 Now time to go to the frontend part...
 
-** Frontend setting-up **
+**Frontend setting-up**
   
   
 1)  First of course it add the needed library to our vendors folder:  
