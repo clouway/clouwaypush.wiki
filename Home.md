@@ -49,7 +49,7 @@ public class LanguageAddedPushEvent extends PushEvent{
 }
 ```  
 
-And finally lets say the rest service there we are going to create the Push Event
+And finally lets say the REST SERVICE there we are going to create the Push Event
 ```java
   @Post
   public Reply<?> add(Request request) {
@@ -63,7 +63,10 @@ And finally lets say the rest service there we are going to create the Push Even
 
     return Reply.saying().ok();
   }
-```  
+```
+
+Bang! Everything is done. Easy isn't it?
+  
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
