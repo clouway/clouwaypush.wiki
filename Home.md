@@ -115,11 +115,12 @@ angular.module('ourApp.languages', [
     var registeredLanguageHandler = pushApi.bulkBind('RegisteredLanguage', function (data) {
 
       var language = data.language;
-
+      // add the new element to the list and sort it
       $scope.langs.push({id: language.id, isActive: language.isActive});
       $scope.langs.sort(comparator);
     });
 ```
+
 
 - flush  
 ```javascript
