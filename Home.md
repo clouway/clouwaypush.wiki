@@ -82,7 +82,10 @@ or like a script in index.html:
 `<script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>`
   
   
-3) 
+3) As we mentioned index.html has to do one more thing here. Add one more script line:
+```javascript
+<script type="text/javascript" src="/_ah/channel/jsapi"></script>
+```
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
