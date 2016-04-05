@@ -4,6 +4,7 @@ Welcome to the clouwaypush wiki!
   **Server-side setting-up**  
   
   
+
   1)  Add clouwaypush-2.0.jar to the project classpath.  
   
   *If you use IntellijIdea:  
