@@ -1,6 +1,6 @@
 Welcome to the clouwaypush wiki!
 
-**--== Server-side setting-up. ==--**
+** Server-side setting-up **
 
 1)  
   Add clouwaypush-2.0.jar to the project classpath.  
@@ -66,7 +66,20 @@ And finally lets say the REST SERVICE where we are going to create the Push Even
 ```
 
 Bang! Everything is done. Easy isn't it?
+Now time to go to the frontend part...
+
+** Frontend setting-up **
+
+1)
+First of course it add the needed library to our vendors folder:  
+`bower install clouway/clouwaypush#master --save-dev`
+
+2)  Add it to build-config.js in js vendor-files section: 
+`'vendor/clouwaypush/frontend/dist/clouwaypush.js',`
+or like a script in index.html:
+<script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>
   
+3) 
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
