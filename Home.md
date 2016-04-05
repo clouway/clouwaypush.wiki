@@ -81,13 +81,13 @@ Now time to go to the frontend part...
 `'vendor/clouwaypush/frontend/dist/clouwaypush.js',`  
   
 or like a script in index.html:
-```javascript 
+```javascript   
 <script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>
 ```
   be careful with absolute and relative paths :smile: 
   
-3) As we mentioned index.html has to do one more thing here. Add one more line:
-```javascript
+3) As we mentioned index.html has to do one more thing here. Add one more line:  
+```javascript  
 <script type="text/javascript" src="/_ah/channel/jsapi"></script>
 ```
 If intrested why it is needed here is some more information:
@@ -97,8 +97,8 @@ https://cloud.google.com/appengine/docs/java/channel/javascript
 
 There are three parts.
 
-- create the handler
-```javascript
+- create the handler  
+```javascript  
     var registeredLanguageBind = pushApi.bulkBind('RegisteredLanguage', function (data) {
 
       var language = data.language;
@@ -108,8 +108,7 @@ There are three parts.
     });
 ```
 
-- flush
-```
+- flush  
 ```javascript
 pushApi.flushBulkBind();
 ```
@@ -119,7 +118,6 @@ pushApi.flushBulkBind();
     // Cleaning up the push event bindings when the page is changed($scope is destroyed).
     $scope.$on('$destroy', function (event) {
       pushApi.unbind('RegisteredLanguage', registeredLanguageBind);
-      console.log('scope destroyed');
     });
 ```
     
