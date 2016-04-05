@@ -54,12 +54,12 @@ public class LanguageAddedPushEvent extends PushEvent{
 
 And finally somewere in the code where we are going to create the Push Event
 ```java
-
+    ...
     Language language = new Language(languageName, false);
 
     repository.add(language);
     pushService.get().pushEvent(new LanguageAddedPushEvent("RegisteredLanguage", new LanguageDto(languageName, false)));
-  }
+    ...
 ```
 
 Bang! Everything is done. Easy isn't it?
