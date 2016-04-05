@@ -79,7 +79,9 @@ Now time to go to the frontend part...
 `'vendor/clouwaypush/frontend/dist/clouwaypush.js',`  
   
 or like a script in index.html:
-`<script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>`
+```javascript 
+<script type="text/javascript" src="vendor/clouwaypush/frontend/dist/clouwaypush.js"></script>
+```
   
   
 3) As we mentioned index.html has to do one more thing here. Add one more line:
