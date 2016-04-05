@@ -1,5 +1,6 @@
 Welcome to the clouwaypush wiki!
 
+### Documentation
 
   **Server-side setting-up**  
   
@@ -132,7 +133,9 @@ pushApi.flushBulkBind();
       pushApi.unbind('RegisteredLanguage', registeredLanguageHandler);
     });
 ```
-    
-### Documentation
+
+Done! Easy to set up and use.   
+
+For extra information check workflow chart
 * [Subscribe for event](Subscribe-for-event)
 
