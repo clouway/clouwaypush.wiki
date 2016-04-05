@@ -93,8 +93,36 @@ or like a script in index.html:
 If intrested why it is needed here is some more information:
 https://cloud.google.com/appengine/docs/java/channel/javascript
 
-4)  
+4)  Last step - attach the handler in the controller:
 
+There are three parts.
+
+- create the handler
+```javascript
+    var registeredLanguageBind = pushApi.bulkBind('RegisteredLanguage', function (data) {
+
+      var language = data.language;
+
+      $scope.langs.push({id: language.id, isActive: language.isActive});
+      $scope.langs.sort(compare);
+    });
+```
+
+- flush
+```
+```javascript
+pushApi.flushBulkBind();
+```
+
+- free the resources after leave the controller
+```javascript
+    // Cleaning up the push event bindings when the page is changed($scope is destroyed).
+    $scope.$on('$destroy', function (event) {
+      pushApi.unbind('RegisteredLanguage', registeredLanguageBind);
+      console.log('scope destroyed');
+    });
+```
+    
 ### Documentation
 * [Subscribe for event](Subscribe-for-event)
 
