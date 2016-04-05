@@ -117,7 +117,7 @@ angular.module('ourApp.languages', [
       var language = data.language;
 
       $scope.langs.push({id: language.id, isActive: language.isActive});
-      $scope.langs.sort(compare);
+      $scope.langs.sort(comparator);
     });
 ```
 
