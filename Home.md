@@ -104,7 +104,7 @@ angular.module('ourApp.languages', [
   ])
 ```
 
-- inject `pushApi` the service in the controller
+- inject the `pushApi` service in out controller
 ```javascript
 .controller('LanguagesCtrl', function LanguagesCtrl($scope, pushApi) {
 ```
