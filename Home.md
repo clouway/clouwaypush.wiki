@@ -4,7 +4,7 @@ Welcome to the clouwaypush wiki!
   **Server-side setting-up**  
   
   
-1)  Add clouwaypush-2.0.jar to the project classpath.  
+  1)  Add clouwaypush-2.0.jar to the project classpath.  
   
   *If you use IntellijIdea:  
   -create lib folder /if such do not exists/  
@@ -12,14 +12,14 @@ Welcome to the clouwaypush wiki!
   -right click on it and choose `add as library`  
   
   
-2)  In the Guice module add the next lines:  
+  2)  In the Guice module add the next lines:  
 ```java
     int subscriptionsRenewTimeInMinutes = 10;
     install(new PushChannelModule(subscriptionsRenewTimeInMinutes, GsonPushEventSerializer.class));
 ```  
   
   
-3)  Now lets create our example classes   
+  3)  Now lets create our example classes   
   Our Data Transfer Object - DTO   
 ```java
 class LanguageDto {
