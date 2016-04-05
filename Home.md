@@ -52,19 +52,13 @@ public class LanguageAddedPushEvent extends PushEvent{
 }
 ```  
 
-And finally lets say the REST SERVICE where we are going to create the Push Event
+And finally somewere in the code where we are going to create the Push Event
 ```java
-  @Post
-  public Reply<?> add(Request request) {
-
-    String languageName = request.param("languageName");
 
     Language language = new Language(languageName, false);
 
     repository.add(language);
     pushService.get().pushEvent(new LanguageAddedPushEvent("RegisteredLanguage", new LanguageDto(languageName, false)));
-
-    return Reply.saying().ok();
   }
 ```
 
